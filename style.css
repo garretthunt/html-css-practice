@@ -1,3 +1,13 @@
+/*
+       selector {            <- WHICH elements from HTML tag
+           property: value;  <- WHAT to change
+       }
+
+   Units:  px = pixels   em = x font size   % = x parent width
+   */
+
+/* ---------- COLORS ----------
+   Set once here, use anywhere with var(--name). */
 
 :root {
     --bg: #13070C;
@@ -9,8 +19,9 @@
 body {
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     /* background-color: rgb(56, 56, 56); */
+    cursor: url('https://img.icons8.com/?size=100&id=Q83hBDdigOPW&format=png&color=000000') 16 16, auto;
     background-color: var(--bg);
-    background-image: url('greenbkg.jpeg');
+    background-image: url('bg.gif');
     /* color: rgb(240, 240, 240); */
     color: var(--text);
     margin: 20px;
