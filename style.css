@@ -1,13 +1,24 @@
+
+:root {
+    --bg: #13070C;
+    --text: #EFF9F0;
+    --mauve: #6B4D57;
+    --almond: #DDC8C4;
+}
+
 body {
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: rgb(56, 56, 56);
-    color: rgb(240, 240, 240);
+    /* background-color: rgb(56, 56, 56); */
+    background-color: var(--bg);
+    background-image: url('greenbkg.jpeg');
+    /* color: rgb(240, 240, 240); */
+    color: var(--text);
     margin: 20px;
     text-align: center;
 }
 
 h1 {
-    background-color:brown;
+    background-color:var(--mauve);
 }
 
 p, ul, ol, table {
@@ -17,8 +28,8 @@ p, ul, ol, table {
 }
 
 table {
-    background-color: black;
-    color: green;
+    background-color: var(--almond);
+    color: var(--text);
     width: 60%;
 }
 
@@ -37,4 +48,7 @@ a:hover {
 
 img {
     width: 400px;
+    border: 2px solid var(--almond);
+    border-radius: 8px;
+    box-shadow: 0 6px 6px 0 rgba(193, 52, 52, 0.5);
 }
